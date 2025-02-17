@@ -1,5 +1,3 @@
-Welcome to the FoodScannerApp wiki!
-
 # GIT
 The choice of source control for this project was Git.
 It was selected because it allowed me to more easily manage the development of the project.
